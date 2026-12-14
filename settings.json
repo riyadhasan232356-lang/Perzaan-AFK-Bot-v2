@@ -2,13 +2,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "PerzaanLive",
+    "username": "24/7",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "magnasmp.aternos.me",
-    "port": 54061,
+    "ip": "bdtop10.mcsh.gg",
+    "port": 25565,
     "version": "1.21.1"
   },
   "position": {
