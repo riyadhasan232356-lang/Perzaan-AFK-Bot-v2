@@ -7,8 +7,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "bdtop10.mcsh.gg",
-    "port": 25565,
+    "ip": "magnasmp.aternos.me",
+    "port": 54061 ,
     "version": "1.21.1"
   },
   "position": {
